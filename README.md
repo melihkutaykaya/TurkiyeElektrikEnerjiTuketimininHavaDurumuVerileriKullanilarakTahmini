@@ -77,7 +77,7 @@ enerji/
 ## Veri Kaynakları
 
 - **EPIAS Şeffaflık Platformu** — Gerçek zamanlı tüketim verileri (2024–2025)  
-  https://seffaflik.epias.com.tr/transparency/tuketim/gerceklesen-tuketim/gercek-zamanli-tuketim.xhtml
+  https://seffaflik.epias.com.tr/
 
 - **Meteostat** — 81 il için günlük hava durumu istatistikleri  
   https://meteostat.net | Python: `pip install meteostat`
